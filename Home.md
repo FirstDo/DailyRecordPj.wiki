@@ -20,4 +20,5 @@
 4. SettingViewController
 앱에 필요한 각종 설정을 할 수 있는 뷰
 
+<img scr = "https://user-images.githubusercontent.com/69573768/142853752-5df94a63-adcd-466b-801c-b9a10f063b99.png" width = "30%" height = "30%">
 
