@@ -9,6 +9,10 @@
 #### 1. AnalysisViewController
 이 달의 기분 분포를 파이차트로 보여주는 뷰
 
+<img src = "https://user-images.githubusercontent.com/69573768/142859354-eeddfb32-74f6-46db-a53d-39ed3255257f.png" width = "25%" height = "25%">
+
+해당 화면에 진입할 때마다(ViewWillAppear가 호출될 때마다) 이달의 기분분포를 파이차트로 그려줌 (CABasicAnimation, UIBezierPath 를 이용)
+
 #### 2. CalendarViewController
 캘린더가 있는 뷰, 새로운 기록을 추가하거나, 기존 기록의 수정, 삭제가 가능
 
@@ -27,6 +31,7 @@
 데이터를 입력받기 위한 InputViewController를 만들고, 같은 VC를 동일하게 호출 하면서 구성<br>
 데이터 저장은 singleton pattern으로 UserInputData 라는 클래스를 이용.<br>
 모든 입력이 끝나면, saveContent() 함수를 간접적으로 호출해서 데이터를 저장<br>
+본 화면에서 데이터가 업데이트 될때마다 notification을 post해서 필요한 부분에서 데이터와 뷰를 업데이트 <br>
 
 
 #### 3. ListViewController
