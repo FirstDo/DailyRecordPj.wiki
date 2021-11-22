@@ -22,6 +22,8 @@
 
 <img src = "https://user-images.githubusercontent.com/69573768/142857371-2c3dfa6c-e946-4baf-96c0-8e08e3ff9188.png" width = "25%" height = "25%">
 
+<img src = "https://user-images.githubusercontent.com/69573768/142857377-4f7c0766-9dca-47d0-824c-54367af8889a.png" width = "25%" height = "25%">
+
 #### 3. ListViewController
 기록을 리스트 형태로 보여주는 뷰
 
