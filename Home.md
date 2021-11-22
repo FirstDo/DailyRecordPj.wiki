@@ -12,6 +12,10 @@
 #### 2. CalendarViewController
 캘린더가 있는 뷰, 새로운 기록을 추가하거나, 기존 기록의 수정, 삭제가 가능
 
+<img src = "https://user-images.githubusercontent.com/69573768/142857076-6a8821c9-743b-4e59-b2bf-1e7ec9dcbf16.png" width = "30%" height = "30%">
+
+<img src = "https://user-images.githubusercontent.com/69573768/142857357-67205ba1-a355-45ef-bb40-456f314e6937.png" width = "25%" height = "25%">
+
 #### 3. ListViewController
 기록을 리스트 형태로 보여주는 뷰
 
