@@ -24,6 +24,11 @@
 
 <img src = "https://user-images.githubusercontent.com/69573768/142857377-4f7c0766-9dca-47d0-824c-54367af8889a.png" width = "25%" height = "25%">
 
+데이터를 입력받기 위한 InputViewController를 만들고, 같은 VC를 동일하게 호출 하면서 구성
+데이터 저장은 singleton pattern으로 UserInputData 라는 클래스를 이용. 
+모든 입력이 끝나면, saveContent() 함수를 간접적으로 호출해서 데이터를 저장
+
+
 #### 3. ListViewController
 기록을 리스트 형태로 보여주는 뷰
 
@@ -42,4 +47,15 @@ custom한 pickerView를 통해, 원하는 년/월을 선택하면 해당 달의 
 - 푸쉬 알림 설정 (미구현): local notification을 이용하여 push alarm 을 구현할 예정
 - 리뷰 남기기 (미구현): app store에 리뷰를 바로 남길 수 있게 연결할 예정 
 - 오픈소스 라이센스 & 버전: 앱의 버전정보와 사용한 오픈소스를 명시함
+
+
+
+11/22일 (월) 기준 더 수정해야 할것
+
+1. tab bar 아이콘의 color와 image 꾸미기
+2. InputViewController의 기분을 고르는 화면 아이콘 디자인을 바꾸기, 너무 별로다
+3. AnalysisViewController가 너무 허전하다.. 추가할게 있는지 생각해보기
+4. 로컬 push Notification 구현. switch가 on일경우 정해진 시간 (9시? 10시? 11시?) 에 유저에게 push 보내기
+5. launch screen, app icon 생각하기!
+6. 마지막으로 테스트 플라이트로 주변사람들에게 의견 물어보기 (어느정도 봐줄만 해지면 출시하자!)
 
