@@ -12,7 +12,12 @@
 #### 2. CalendarViewController
 캘린더가 있는 뷰, 새로운 기록을 추가하거나, 기존 기록의 수정, 삭제가 가능
 
-<img src = "https://user-images.githubusercontent.com/69573768/142857076-6a8821c9-743b-4e59-b2bf-1e7ec9dcbf16.png" width = "30%" height = "30%">
+캘린더를 보여주는 메인 페이지, 오늘은 today로, 날짜는 연한회색으로 표시했으며, 해당 날짜에 기록이 있다면, date를 검은색, 해당 cell의 border를 기분에 따라서 [노랑, 파랑, 초록, 빨강] 으로 표시하도록 하였다. (FSCalendar Apperence를 이용) 또한 하단의 뷰에 해당 기록을 표시해준다
+
+<img src = "https://user-images.githubusercontent.com/69573768/142857076-6a8821c9-743b-4e59-b2bf-1e7ec9dcbf16.png" width = "25%" height = "25%">
+
+새롭게 기록
+
 
 <img src = "https://user-images.githubusercontent.com/69573768/142857357-67205ba1-a355-45ef-bb40-456f314e6937.png" width = "25%" height = "25%">
 
