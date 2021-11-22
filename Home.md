@@ -16,10 +16,11 @@
 
 <img src = "https://user-images.githubusercontent.com/69573768/142857076-6a8821c9-743b-4e59-b2bf-1e7ec9dcbf16.png" width = "25%" height = "25%">
 
-새롭게 기록
-
+새로운 기록을 추가하거나 수정하는 부분
 
 <img src = "https://user-images.githubusercontent.com/69573768/142857357-67205ba1-a355-45ef-bb40-456f314e6937.png" width = "25%" height = "25%">
+
+<img src = "https://user-images.githubusercontent.com/69573768/142857371-2c3dfa6c-e946-4baf-96c0-8e08e3ff9188.png" width = "25%" height = "25%">
 
 #### 3. ListViewController
 기록을 리스트 형태로 보여주는 뷰
