@@ -24,9 +24,9 @@
 
 <img src = "https://user-images.githubusercontent.com/69573768/142857377-4f7c0766-9dca-47d0-824c-54367af8889a.png" width = "25%" height = "25%">
 
-데이터를 입력받기 위한 InputViewController를 만들고, 같은 VC를 동일하게 호출 하면서 구성
-데이터 저장은 singleton pattern으로 UserInputData 라는 클래스를 이용. 
-모든 입력이 끝나면, saveContent() 함수를 간접적으로 호출해서 데이터를 저장
+데이터를 입력받기 위한 InputViewController를 만들고, 같은 VC를 동일하게 호출 하면서 구성<br>
+데이터 저장은 singleton pattern으로 UserInputData 라는 클래스를 이용.<br>
+모든 입력이 끝나면, saveContent() 함수를 간접적으로 호출해서 데이터를 저장<br>
 
 
 #### 3. ListViewController
