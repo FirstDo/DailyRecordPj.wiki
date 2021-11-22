@@ -18,6 +18,10 @@
 기록을 리스트 형태로 보여주는 뷰
 <img src = "https://user-images.githubusercontent.com/69573768/142856201-b63250e8-29f3-44e9-8fb0-e34f33d57d9c.png" width = "30%" height = "30%">
 
+<img src = "https://user-images.githubusercontent.com/69573768/142856257-9ca3c44b-2c4e-45bc-94bf-8ece9596a34c.png" width = "30%" height = "30%">
+
+custom한 pickerView를 통해, 원하는 년/월을 선택하면 해당 달의 기록을 fetch해서 리스트로 보여줄 수 있다.
+
 
 4. SettingViewController
 앱에 필요한 각종 설정을 할 수 있는 뷰
