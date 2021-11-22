@@ -10,8 +10,6 @@
 이 달의 기분 분포를 파이차트로 보여주는 뷰
 ![animationGif](https://user-images.githubusercontent.com/69573768/142860271-a989d08a-d8b2-402d-b6a9-6df1afca0919.gif)
 
-<img src = "https://user-images.githubusercontent.com/69573768/142859354-eeddfb32-74f6-46db-a53d-39ed3255257f.png" width = "25%" height = "25%">
-
 해당 화면에 진입할 때마다(ViewWillAppear가 호출될 때마다) 이달의 기분분포를 파이차트로 그려줌 (CABasicAnimation, UIBezierPath 를 이용)
 
 #### 2. CalendarViewController
