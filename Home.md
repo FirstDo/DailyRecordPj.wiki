@@ -38,7 +38,7 @@
 기록을 리스트 형태로 보여주는 뷰
 
 <img src = "https://user-images.githubusercontent.com/69573768/144376174-6b613053-e914-4311-a152-7f1e7763ef69.png" width = "25%" height = "25%">
-<img src = "https://user-images.githubusercontent.com/69573768/142856257-9ca3c44b-2c4e-45bc-94bf-8ece9596a34c.png" width = "25%" height = "25%">
+<img src = "https://user-images.githubusercontent.com/69573768/144376493-9d29df86-d639-40d2-9ca2-5c3a8a9fd666.png" width = "25%" height = "25%">
 
 custom한 pickerView를 통해, 원하는 년/월을 선택하면 해당 달의 기록을 fetch해서 리스트로 보여줄 수 있다.
 
