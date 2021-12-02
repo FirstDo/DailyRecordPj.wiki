@@ -60,11 +60,11 @@ scene delegate.swift에서 앱이 foreground로 올때마다, 알림에 대한 �
 #### 11/22일 (월) 기준 더 수정해야 할것
 
 1. tab bar 아이콘의 color와 image 꾸미기  => 완료
-2. InputViewController의 기분을 고르는 화면 아이콘 디자인을 바꾸기, 너무 별로다
-3. AnalysisViewController가 너무 허전하다.. 추가할게 있는지 생각해보기
+2. InputViewController의 기분을 고르는 화면 아이콘 디자인을 바꾸기, 너무 별로다  => 이미지 변경완료
+3. AnalysisViewController가 너무 허전하다.. 추가할게 있는지 생각해보기   => 기존 잡다한 문자 제거
 4. 로컬 push Notification 구현. switch가 on일경우 정해진 시간 (9시? 10시? 11시?) 에 유저에게 push 보내기  => 완료
-5. launch screen, app icon 생각하기!
-6. 마지막으로 테스트 플라이트로 주변사람들에게 의견 물어보기 (어느정도 봐줄만 해지면 출시하자!)
+5. launch screen, app icon 생각하기!   => 완료
+6. 마지막으로 테스트 플라이트로 주변사람들에게 의견 물어보기 (어느정도 봐줄만 해지면 출시하자!)   => 진행중...
 
 진짜 기능도 기능인데.. UI/UX가 너무어렵다.. ㅠㅠ
 
