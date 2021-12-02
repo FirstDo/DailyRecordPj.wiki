@@ -18,11 +18,11 @@
 
 캘린더를 보여주는 메인 페이지, 오늘은 today로, 날짜는 연한회색으로 표시했으며, 해당 날짜에 기록이 있다면, date를 검은색, 해당 cell의 border를 기분에 따라서 [노랑, 파랑, 초록, 빨강] 으로 표시하도록 하였다. (FSCalendar Apperence를 이용) 또한 하단의 뷰에 해당 기록을 표시해준다
 
-<img src = "https://user-images.githubusercontent.com/69573768/142857076-6a8821c9-743b-4e59-b2bf-1e7ec9dcbf16.png" width = "25%" height = "25%">
+<img src = "https://user-images.githubusercontent.com/69573768/144376151-54c99f4e-ae52-4f5a-a402-d18675af8d51.png" width = "25%" height = "25%">
 
 새로운 기록을 추가하거나 수정하는 부분
 
-<img src = "https://user-images.githubusercontent.com/69573768/142857357-67205ba1-a355-45ef-bb40-456f314e6937.png" width = "25%" height = "25%">
+<img src = "https://user-images.githubusercontent.com/69573768/144376133-f40c97d0-5993-44e2-a03a-718bda983164.png" width = "25%" height = "25%">
 
 <img src = "https://user-images.githubusercontent.com/69573768/142857371-2c3dfa6c-e946-4baf-96c0-8e08e3ff9188.png" width = "25%" height = "25%">
 
@@ -37,7 +37,7 @@
 #### 3. ListViewController
 기록을 리스트 형태로 보여주는 뷰
 
-<img src = "https://user-images.githubusercontent.com/69573768/142856201-b63250e8-29f3-44e9-8fb0-e34f33d57d9c.png" width = "25%" height = "25%">
+<img src = "https://user-images.githubusercontent.com/69573768/144376174-6b613053-e914-4311-a152-7f1e7763ef69.png" width = "25%" height = "25%">
 <img src = "https://user-images.githubusercontent.com/69573768/142856257-9ca3c44b-2c4e-45bc-94bf-8ece9596a34c.png" width = "25%" height = "25%">
 
 custom한 pickerView를 통해, 원하는 년/월을 선택하면 해당 달의 기록을 fetch해서 리스트로 보여줄 수 있다.
@@ -50,9 +50,9 @@ custom한 pickerView를 통해, 원하는 년/월을 선택하면 해당 달의 
 
 - 한주의 시작요일 변경: 시작요일을 월/일 중 원하는 대로 설정가능
 - 푸쉬 알림 설정: local notification을 이용하여 push alarm 을 구현할 예정 => 
-특정시간 (10:00) 에 노티피케이션을 등록하도록 구현하였음. 그리고 해당 스위치를 건들때마다 앱의 설정화면으로 이동하도록 하였다. 
+특정시간 (10:00) 에 노티피케이션을 등록하도록 구현하였음. 그리고 해당 스위치를 건들때마다 앱의 설정화면으로 이동하도록 하였다. <br>
 scene delegate.swift에서 앱이 foreground로 올때마다, 알림에 대한 설정을 확인해서 스위치를 업데이트 하였다.
-- 리뷰 남기기 (미구현): app store에 리뷰를 바로 남길 수 있게 연결할 예정 
+- 리뷰 남기기 (미구현): app store에 리뷰를 바로 남길 수 있게 연결할 예정
 - 오픈소스 라이센스 & 버전: 앱의 버전정보와 사용한 오픈소스를 명시함
 
 
