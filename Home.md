@@ -20,9 +20,7 @@
 
 새로운 기록을 추가하거나 수정하는 부분<br>
 <img src = "https://user-images.githubusercontent.com/69573768/144376133-f40c97d0-5993-44e2-a03a-718bda983164.png" width = "25%" height = "25%">
-
 <img src = "https://user-images.githubusercontent.com/69573768/142857371-2c3dfa6c-e946-4baf-96c0-8e08e3ff9188.png" width = "25%" height = "25%">
-
 <img src = "https://user-images.githubusercontent.com/69573768/142857377-4f7c0766-9dca-47d0-824c-54367af8889a.png" width = "25%" height = "25%">
 
 데이터를 입력받기 위한 InputViewController를 만들고, 같은 VC를 동일하게 호출 하면서 구성<br>
