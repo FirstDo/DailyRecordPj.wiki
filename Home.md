@@ -8,19 +8,17 @@
 #### 하나의 TabBarController에 childVC 4개가 포함되어 있는 단순한 구조
 
 #### 1. AnalysisViewController
-
+이 달의 기분 분포를 파이차트로 보여준다.<br>
 <img src = "https://user-images.githubusercontent.com/69573768/145713549-195214b2-4a64-4926-a397-9f9e81637964.png" width = "25%" height = "25%">
-<br>이 달의 기분 분포를 파이차트로 보여준다.
+
 해당 화면에 진입할 때마다 이달의 기분분포를 파이차트로 그려줌 (CABasicAnimation, UIBezierPath 를 이용)
 => 커스텀을 위해서는.. Chart라이브러리로 변경하는게 나을듯 함.
 
 #### 2. CalendarViewController
+캘린더가 있는 뷰, 새로운 기록을 추가하거나, 기존 기록의 수정, 삭제가 가능<br>
 <img src = "https://user-images.githubusercontent.com/69573768/145713536-b50d703d-6d30-421a-9d8c-b822405b65e6.png" width = "25%" height = "25%">
 
-캘린더가 있는 뷰, 새로운 기록을 추가하거나, 기존 기록의 수정, 삭제가 가능
-
-새로운 기록을 추가하거나 수정하는 부분
-
+새로운 기록을 추가하거나 수정하는 부분<br>
 <img src = "https://user-images.githubusercontent.com/69573768/144376133-f40c97d0-5993-44e2-a03a-718bda983164.png" width = "25%" height = "25%">
 
 <img src = "https://user-images.githubusercontent.com/69573768/142857371-2c3dfa6c-e946-4baf-96c0-8e08e3ff9188.png" width = "25%" height = "25%">
@@ -34,18 +32,15 @@
 
 
 #### 3. ListViewController
-기록을 리스트 형태로 보여주는 뷰
-
+기록을 리스트 형태로 보여주는 뷰<br>
 <img src = "https://user-images.githubusercontent.com/69573768/144376174-6b613053-e914-4311-a152-7f1e7763ef69.png" width = "25%" height = "25%">
 <img src = "https://user-images.githubusercontent.com/69573768/144376493-9d29df86-d639-40d2-9ca2-5c3a8a9fd666.png" width = "25%" height = "25%">
 
 custom한 pickerView를 통해, 원하는 년/월을 선택하면 해당 달의 기록을 fetch해서 리스트로 보여줄 수 있다.
 
-
 #### 4. SettingViewController
+앱에 필요한 각종 설정을 할 수 있는 뷰<br>
 <img src = "https://user-images.githubusercontent.com/69573768/145713551-6147c0e0-b9df-453c-b409-fc20d8e05ab7.png" width = "25%" height = "25%">
-<br>앱에 필요한 각종 설정을 할 수 있는 뷰
-
 
 - 한주의 시작요일 변경: 시작요일을 월/일 중 원하는 대로 설정가능
 - 푸쉬 알림 설정: local notification을 이용하여 push alarm 을 구현할 예정 => 
