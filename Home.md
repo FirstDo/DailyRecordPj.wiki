@@ -1,24 +1,23 @@
+## 앱스토어 심사 대기중..!!
+
 ### 개발환경: Xcode 13, target: iOS 13.0 ~
 ### 개발언어 : Swift
-### 사용한 외부 라이브러리: FSCalendar
-
+### 사용한 라이브러리:  CoreData, FSCalendar
 
 ### 앱의 구조
 #### 하나의 TabBarController에 childVC 4개가 포함되어 있는 단순한 구조
 
 #### 1. AnalysisViewController
-이 달의 기분 분포를 파이차트로 보여주는 뷰
 
-![animationGif](https://user-images.githubusercontent.com/69573768/142860271-a989d08a-d8b2-402d-b6a9-6df1afca0919.gif)
-
-해당 화면에 진입할 때마다(ViewWillAppear가 호출될 때마다) 이달의 기분분포를 파이차트로 그려줌 (CABasicAnimation, UIBezierPath 를 이용)
+<img src = "https://user-images.githubusercontent.com/69573768/145713549-195214b2-4a64-4926-a397-9f9e81637964.png" width = "25%" height = "25%">
+<br>이 달의 기분 분포를 파이차트로 보여준다.
+해당 화면에 진입할 때마다 이달의 기분분포를 파이차트로 그려줌 (CABasicAnimation, UIBezierPath 를 이용)
+=> 커스텀을 위해서는.. Chart라이브러리로 변경하는게 나을듯 함.
 
 #### 2. CalendarViewController
+<img src = "https://user-images.githubusercontent.com/69573768/145713536-b50d703d-6d30-421a-9d8c-b822405b65e6.png" width = "25%" height = "25%">
+
 캘린더가 있는 뷰, 새로운 기록을 추가하거나, 기존 기록의 수정, 삭제가 가능
-
-캘린더를 보여주는 메인 페이지, 오늘은 today로, 날짜는 연한회색으로 표시했으며, 해당 날짜에 기록이 있다면, date를 검은색, 해당 cell의 border를 기분에 따라서 [노랑, 파랑, 초록, 빨강] 으로 표시하도록 하였다. (FSCalendar Apperence를 이용) 또한 하단의 뷰에 해당 기록을 표시해준다
-
-<img src = "https://user-images.githubusercontent.com/69573768/144376151-54c99f4e-ae52-4f5a-a402-d18675af8d51.png" width = "25%" height = "25%">
 
 새로운 기록을 추가하거나 수정하는 부분
 
@@ -44,15 +43,14 @@ custom한 pickerView를 통해, 원하는 년/월을 선택하면 해당 달의 
 
 
 #### 4. SettingViewController
-앱에 필요한 각종 설정을 할 수 있는 뷰
+<img src = "https://user-images.githubusercontent.com/69573768/145713551-6147c0e0-b9df-453c-b409-fc20d8e05ab7.png" width = "25%" height = "25%">
+<br>앱에 필요한 각종 설정을 할 수 있는 뷰
 
-<img src = "https://user-images.githubusercontent.com/69573768/142853752-5df94a63-adcd-466b-801c-b9a10f063b99.png" width = "25%" height = "25%">
 
 - 한주의 시작요일 변경: 시작요일을 월/일 중 원하는 대로 설정가능
 - 푸쉬 알림 설정: local notification을 이용하여 push alarm 을 구현할 예정 => 
 특정시간 (10:00) 에 노티피케이션을 등록하도록 구현하였음. 그리고 해당 스위치를 건들때마다 앱의 설정화면으로 이동하도록 하였다. <br>
 scene delegate.swift에서 앱이 foreground로 올때마다, 알림에 대한 설정을 확인해서 스위치를 업데이트 하였다.
-- 리뷰 남기기 (미구현): app store에 리뷰를 바로 남길 수 있게 연결할 예정
 - 오픈소스 라이센스 & 버전: 앱의 버전정보와 사용한 오픈소스를 명시함
 
 
@@ -66,5 +64,19 @@ scene delegate.swift에서 앱이 foreground로 올때마다, 알림에 대한 �
 5. launch screen, app icon 생각하기!   => 완료
 6. 마지막으로 테스트 플라이트로 주변사람들에게 의견 물어보기 (어느정도 봐줄만 해지면 출시하자!)   => 진행중...
 
+#### 12/12 (일) 업데이트
+1. 아이폰만 지원
+2. 라이크 모드 고정
+3. 세로모드 고정
+심사제출 완료.. 왜 배포 자동화를 하는지 알것 같다. 처음이라서 그런지 몰라도 일일히 하나하나 입력하기 너무 귀찮다..
+
 진짜 기능도 기능인데.. UI/UX가 너무어렵다.. ㅠㅠ
+
+
+추후 업데이트해야할 기능
+- 기분 색 custom 가능하게
+- 알람시간 custom 가능하게
+- 다크모드 지원
+- UI를 좀만더 예쁘게 하나하나 고쳐보자.. 너무 안예뻐!
+
 
